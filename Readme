@@ -5,6 +5,7 @@ Designed for the Unbake API task: multilingual, word-timestamp-aware, hallucinat
 1-start by activating venv and installing venv and installing the requirements.txt
 сначала активируйте виртуальное окружение (venv) и установите зависимости из requirements.txt
 
+
 2-go to tests
 перейдите в папку tests
 install the required library for testing with numpy
