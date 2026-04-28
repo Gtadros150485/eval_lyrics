@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+eval_lyrics/__init__.py
+eval_lyrics/__main__.py
+eval_lyrics/cli.py
+eval_lyrics/evaluator.py
+eval_lyrics/io.py
+eval_lyrics/metrics.py
+eval_lyrics/models.py
+eval_lyrics/normalise.py
+eval_lyrics/report.py
+eval_lyrics_lib.egg-info/PKG-INFO
+eval_lyrics_lib.egg-info/SOURCES.txt
+eval_lyrics_lib.egg-info/dependency_links.txt
+eval_lyrics_lib.egg-info/requires.txt
+eval_lyrics_lib.egg-info/top_level.txt
+tests/test_metrics.py

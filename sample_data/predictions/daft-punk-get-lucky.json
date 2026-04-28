@@ -1,0 +1,13 @@
+{
+  "track_id": "daft-punk-get-lucky",
+  "language": "en",
+  "words": [
+    {"word": "We're",  "start": 11.85, "end": 12.05},
+    {"word": "up",     "start": 12.10, "end": 12.25},
+    {"word": "all",    "start": 12.28, "end": 12.45},
+    {"word": "night",  "start": 12.50, "end": 12.72},
+    {"word": "to",     "start": 12.78, "end": 12.88},
+    {"word": "get",    "start": 12.92, "end": 13.08},
+    {"word": "luckily","start": 13.12, "end": 13.52}
+  ]
+}

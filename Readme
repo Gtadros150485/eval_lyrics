@@ -1,0 +1,21 @@
+eval_lyrics
+Evaluation suite for time-synced lyrics transcription.
+Designed for the Unbake API task: multilingual, word-timestamp-aware, hallucination-aware
+
+1-start by activating venv and installing venv and installing the requirements.txt
+сначала активируйте виртуальное окружение (venv) и установите зависимости из requirements.txt
+
+2-go to tests
+перейдите в папку tests
+install the required library for testing with numpy
+установите необходимые библиотеки для тестирования:
+pip install pytest numpy jiwer
+
+3-to test the project either to run the tests file manually or using this command
+для запуска тестов можно либо запускать файлы вручную, либо использовать команду
+pytest tests/ -v
+
+you should see passing test cases with accuracy percentage
+в результате вы должны увидеть, что тесты проходят успешно и отображается процент точности
+
+
